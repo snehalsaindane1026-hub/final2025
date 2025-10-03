@@ -1,0 +1,23 @@
+package runner;
+
+import io.cucumber.testng.AbstractTestNGCucumberTests;
+import io.cucumber.testng.CucumberOptions;
+
+@CucumberOptions
+(
+		
+	features="scr/test/resource/Business_Logic",	
+		glue="mapping", 
+		tags="@SmokeTest",
+		plugin={"pretty","io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"}
+				
+)
+
+public class RunTest extends AbstractTestNGCucumberTests
+{
+
+	
+	
+	
+	
+}

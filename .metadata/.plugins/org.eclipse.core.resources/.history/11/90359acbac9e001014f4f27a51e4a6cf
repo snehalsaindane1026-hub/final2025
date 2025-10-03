@@ -1,0 +1,4 @@
+driverPathChrome=E:\\AutomationToolsSupport\\chromedriver.exe"
+driverFireFox=E:\AutomationToolsSupport\\geckodriver.exe
+url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+implicitlyWait=10

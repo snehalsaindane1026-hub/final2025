@@ -1,0 +1,24 @@
+Feature: Login functionality
+
+Background: user is on main page
+Given user opens "webdriver.chrome.driver" chrome browser with exe "E:\\AutomationToolsSupport\\chromedriver.exe"
+Given user enter url as "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" 
+
+@SokeTest
+Scenario: Login functinality with valid username and valid password
+When user enter "Admin" as username
+When user enter "admin123" as password
+When user click on  login button
+Then Application shows user profile to user
+
+@RegressionTest
+Scenario Outline: Login functinality with Invalid username and valid password
+When user enter "<Username>" as username
+When user enter "<Password>"as password
+When user click on  login button
+Then Application shows aaproriate error message
+
+Examples:
+         | Username| Password |
+         |ADMIN01|admin123|
+         | Admin| ADMIN321 |
